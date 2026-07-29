@@ -7,7 +7,7 @@ namespace JwtAuthApi.Controllers;
 [ApiController]
 public class TestController : ControllerBase
 {
-    [Authorize]
+    [Authorize(Roles = "Admin")]
     [HttpGet("secure")]
     public IActionResult SecureEndpoint()
     {
